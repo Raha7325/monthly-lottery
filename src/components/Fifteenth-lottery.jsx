@@ -1,17 +1,17 @@
 import CircleItem from './CircleItem';
 
-const SeventeenthLottery = () => {
+const FifteenthLottery = () => {
     const lotteryData = [
-        { number: '۳', label: '.' },
+        { number: '۳', label: "۱۴۰۴-۱۱-۱۵", isDisabled: true  },
         { number: '۲', label: "۱۴۰۴-۰۹-۱۵", isDisabled: true },
         { number: '۱', label: '.' },
         { number: '۶', label: "۱۴۰۴-۱۰-۱۵", isDisabled: true},
-        { number: '۵', label: '.' },
-        { number: '۴', label: '.' },
+        { number: '۵', label: "۱۴۰۵-۰۲-۱۵", isDisabled: true  },
+        { number: '۴', label: "۱۴۰۵-۰۳-۱۵", isDisabled: true },
         { number: '۹', label: "۱۴۰۴-۰۸-۱۵", isDisabled: true  },
-        { number: '۸', label: '.' },
+        { number: '۸', label: "۱۴۰۵-۱۲-۱۵", isDisabled: true  },
         { number: '۷', label: '.' },
-        { number: '۱۰', label: '.', isCentered: true},
+        { number: '۱۰', label: "۱۴۰۵-۰۱-۱۵", isDisabled: true, isCentered: true},
     ]
     return (
         <div className="flex-col mt-[40px] md:mt-0 shadow-md p-4">
@@ -36,4 +36,4 @@ const SeventeenthLottery = () => {
         </div>
     );
 }
-export default SeventeenthLottery;
+export default FifteenthLottery;

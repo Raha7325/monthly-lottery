@@ -1,9 +1,7 @@
 import './style/App.css';
-import TwentyLottery from './components/TwentyFive-lottery'
-import TenthLottery from './components/Tenth-lottery'
 import FifteenthLottery from './components/Fifteenth-lottery'
 import SeventhLottery from './components/seventh-lottery'
-
+import FifthLottery from './components/fifth-lottery'
 function App() {
   return (
     <div className='App w-full h-full bg-gray-100 px-4 py-8'>
@@ -30,10 +28,9 @@ function App() {
               </li>
             </ul>
           </div>
+          <FifthLottery />
           <SeventhLottery />
-          <TenthLottery className='col-span-1' />
           <FifteenthLottery className='col-span-1' />
-          <TwentyLottery className='col-span-1' />
         </div>
       </header>
     </div>

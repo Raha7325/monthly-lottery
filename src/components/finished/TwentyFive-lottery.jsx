@@ -1,4 +1,4 @@
-import CircleItem from './CircleItem';
+import CircleItem from '../CircleItem';
 
 const SeventeenthLottery = () => {
     const lotteryData = [

@@ -2,16 +2,16 @@ import CircleItem from './CircleItem';
 
 const SeventeenthLottery = () => {
     const lotteryData = [
-        { number: '۳', label: '.' },
+        { number: '۳', label: "۱۴۰۵-۰۲-۰۷", isDisabled: true  },
         { number: '۲', label: '.' },
         { number: '۱', label: '.' },
         { number: '۶', label: '.' },
-        { number: '۵', label: '.' },
+        { number: '۵', label: "۱۴۰۴-۱۲-۰۷", isDisabled: true  },
         { number: '۴', label: '.' },
-        { number: '۹', label: '.' },
-        { number: '۸', label: '.' },
+        { number: '۹', label: "۱۴۰۴-۱۱-۰۷", isDisabled: true  },
+        { number: '۸', label: "۱۴۰۵-۰۳-۰۷", isDisabled: true  },
         { number: '۷', label: '.' },
-        { number: '۱۰', label: '.', isCentered: true },
+        { number: '۱۰', label: "۱۴۰۵-۰۱-۰۷", isDisabled: true , isCentered: true },
     ]
     return (
         <div className="flex-col mt-[40px] md:mt-0 shadow-md p-4">
