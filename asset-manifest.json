@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/monthly-lottery/static/css/main.68f4e9f8.css",
-    "main.js": "/monthly-lottery/static/js/main.3b710ddf.js",
+    "main.css": "/monthly-lottery/static/css/main.2ac03108.css",
+    "main.js": "/monthly-lottery/static/js/main.b60bdd1b.js",
     "static/js/787.b384c82a.chunk.js": "/monthly-lottery/static/js/787.b384c82a.chunk.js",
     "index.html": "/monthly-lottery/index.html",
-    "main.68f4e9f8.css.map": "/monthly-lottery/static/css/main.68f4e9f8.css.map",
-    "main.3b710ddf.js.map": "/monthly-lottery/static/js/main.3b710ddf.js.map",
+    "main.2ac03108.css.map": "/monthly-lottery/static/css/main.2ac03108.css.map",
+    "main.b60bdd1b.js.map": "/monthly-lottery/static/js/main.b60bdd1b.js.map",
     "787.b384c82a.chunk.js.map": "/monthly-lottery/static/js/787.b384c82a.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.68f4e9f8.css",
-    "static/js/main.3b710ddf.js"
+    "static/css/main.2ac03108.css",
+    "static/js/main.b60bdd1b.js"
   ]
 }
