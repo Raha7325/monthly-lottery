@@ -3,14 +3,14 @@ import CircleItem from './CircleItem';
 const SeventeenthLottery = () => {
     const lotteryData = [
         { number: '۳', label: "۱۴۰۵-۰۲-۰۷", isDisabled: true  },
-        { number: '۲', label: '.' },
+        { number: '۲', label: "۱۴۰۵-۰۴-۰۷", isDisabled: true },
         { number: '۱', label: '.' },
         { number: '۶', label: '.' },
         { number: '۵', label: "۱۴۰۴-۱۲-۰۷", isDisabled: true  },
         { number: '۴', label: '.' },
         { number: '۹', label: "۱۴۰۴-۱۱-۰۷", isDisabled: true  },
         { number: '۸', label: "۱۴۰۵-۰۳-۰۷", isDisabled: true  },
-        { number: '۷', label: '.' },
+        { number: '۷', label: "۱۴۰۵-۰۵-۰۷", isDisabled: true },
         { number: '۱۰', label: "۱۴۰۵-۰۱-۰۷", isDisabled: true , isCentered: true },
     ]
     return (

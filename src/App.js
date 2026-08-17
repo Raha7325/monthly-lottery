@@ -1,6 +1,6 @@
 import './style/App.css';
-import FifteenthLottery from './components/Fifteenth-lottery'
 import SeventhLottery from './components/seventh-lottery'
+import TwentyFiveLottery from './components/TwentyFive-lottery'
 import FifthLottery from './components/fifth-lottery'
 function App() {
   return (
@@ -30,7 +30,7 @@ function App() {
           </div>
           <FifthLottery />
           <SeventhLottery />
-          <FifteenthLottery className='col-span-1' />
+          <TwentyFiveLottery />
         </div>
       </header>
     </div>
