@@ -9,7 +9,7 @@ const FifthLottery = () => {
     { number: "۵", label: "" },
     { number: "۴", label: "" },
     { number: "۹", label: "۱۴۰۵-۰۳-۰۵", isDisabled: true },
-    { number: "۸", label: "" },
+    { number: "۸", label: "۱۴۰۵-۰۶-۰۵", isDisabled: true },
     { number: "۷", label: "۱۴۰۵-۰۴-۰۵", isDisabled: true },
     { number: "۱۰",label: "", isCentered: true },
   ];
