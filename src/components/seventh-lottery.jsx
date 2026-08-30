@@ -7,7 +7,7 @@ const SeventeenthLottery = () => {
         { number: '۱', label: '.' },
         { number: '۶', label: '.' },
         { number: '۵', label: "۱۴۰۴-۱۲-۰۷", isDisabled: true  },
-        { number: '۴', label: '.' },
+        { number: '۴', label: "۱۴۰۵-۰۶-۰۷", isDisabled: true },
         { number: '۹', label: "۱۴۰۴-۱۱-۰۷", isDisabled: true  },
         { number: '۸', label: "۱۴۰۵-۰۳-۰۷", isDisabled: true  },
         { number: '۷', label: "۱۴۰۵-۰۵-۰۷", isDisabled: true },
