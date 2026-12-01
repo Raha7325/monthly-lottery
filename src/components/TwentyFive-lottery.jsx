@@ -5,12 +5,12 @@ const TwentyFiveLottery = () => {
         { number: '۳', label: '.' },
         { number: '۲', label: '.' },
         { number: '۱', label: '.' },
-        { number: '۶', label: '.' },
+        { number: '۶', label: "۱۴۰۵-۰۶-۲۵", isDisabled: true },
         { number: '۵', label: '.' },
         { number: '۴', label: '.' },
-        { number: '۹', label: '.' },
+        { number: '۹', label: "۱۴۰۵-۷-۲۵", isDisabled: true},
         { number: '۸', label: '.' },
-        { number: '۷', label: '.' },
+        { number: '۷', label: "۱۴۰۵-۰۸-۲۵", isDisabled: true },
         { number: '۱۰', label: '.', isCentered: true },
     ]
     return (

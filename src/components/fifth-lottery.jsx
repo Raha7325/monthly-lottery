@@ -2,11 +2,11 @@ import CircleItem from "./CircleItem";
 
 const FifthLottery = () => {
   const lotteryData = [
-    { number: "۳", label: "" },
+    { number: "۳", label: "۱۴۰۵-۰۷-۰۵", isDisabled: true },
     { number: "۲", label: "۱۴۰۵-۰۵-۰۵", isDisabled: true },
     { number: "۱", label: "" },
-    { number: "۶", label: "" },
-    { number: "۵", label: "" },
+    { number: "۶", label: "۱۴۰۵-۰۹-۰۵", isDisabled: true },
+    { number: "۵", label: "۱۴۰۵-۰۸-۰۵", isDisabled: true },
     { number: "۴", label: "" },
     { number: "۹", label: "۱۴۰۵-۰۳-۰۵", isDisabled: true },
     { number: "۸", label: "۱۴۰۵-۰۶-۰۵", isDisabled: true },

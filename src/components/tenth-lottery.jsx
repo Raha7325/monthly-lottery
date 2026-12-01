@@ -2,21 +2,21 @@ import CircleItem from './CircleItem';
 
 const SeventeenthLottery = () => {
     const lotteryData = [
-        { number: '۳', label: "۱۴۰۵-۰۲-۰۷", isDisabled: true  },
-        { number: '۲', label: "۱۴۰۵-۰۴-۰۷", isDisabled: true },
+        { number: '۳', label: "۱۴۰۵-۰۹-۱۰", isDisabled: true  },
+        { number: '۲', label: '.' },
         { number: '۱', label: '.' },
-        { number: '۶', label: "۱۴۰۵-۰۶-۰۷", isDisabled: true},
-        { number: '۵', label: "۱۴۰۴-۱۲-۰۷", isDisabled: true  },
+        { number: '۶', label: '.' },
+        { number: '۵', label: '.' },
         { number: '۴', label: '.' },
-        { number: '۹', label: "۱۴۰۴-۱۱-۰۷", isDisabled: true  },
-        { number: '۸', label: "۱۴۰۵-۰۳-۰۷", isDisabled: true  },
-        { number: '۷', label: "۱۴۰۵-۰۵-۰۷", isDisabled: true },
-        { number: '۱۰', label: "۱۴۰۵-۰۱-۰۷", isDisabled: true , isCentered: true },
+        { number: '۹', label: '.' },
+        { number: '۸', label: '.' },
+        { number: '۷', label: '.' },
+        { number: '۱۰', label: '.', isCentered: true },
     ]
     return (
         <div className="flex-col mt-[40px] md:mt-0 shadow-md p-4">
             <div className="mb-10 px-3 py-1 rounded-md bg-amber-200 text-center text-amber-400 font-bold">
-                صندوق ۷ ام <span className="text-xs">(شروع از  ۰۷-۱۰-۱۴۰۴)</span>
+                صندوق ۱۰ ام <span className="text-xs">(شروع از  ۱۰-۰۸-۱۴۰۵)</span>
             </div>
             <div className="grid grid-cols-3 gap-x-4 gap-y-5 place-items-center">
                 {lotteryData.map((item, index) => (

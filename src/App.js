@@ -1,5 +1,5 @@
 import './style/App.css';
-import SeventhLottery from './components/seventh-lottery'
+import TenthLottery from './components/tenth-lottery'
 import TwentyFiveLottery from './components/TwentyFive-lottery'
 import FifthLottery from './components/fifth-lottery'
 function App() {
@@ -29,7 +29,7 @@ function App() {
             </ul>
           </div>
           <FifthLottery />
-          <SeventhLottery />
+          <TenthLottery />
           <TwentyFiveLottery />
         </div>
       </header>
