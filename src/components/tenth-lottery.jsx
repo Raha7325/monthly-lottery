@@ -2,7 +2,7 @@ import CircleItem from './CircleItem';
 
 const SeventeenthLottery = () => {
     const lotteryData = [
-        { number: '۳', label: "۱۴۰۵-۰۹-۱۰", isDisabled: true  },
+        { number: '۳', label: "۱۴۰۵-۹-۱۰", isDisabled: true  },
         { number: '۲', label: '.' },
         { number: '۱', label: '.' },
         { number: '۶', label: '.' },
